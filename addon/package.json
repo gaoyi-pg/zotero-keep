@@ -1,0 +1,18 @@
+{
+  "name": "keepzotero-9.0",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Keep Zotero in the taskbar and prevent repeated launches due to accidental clicks",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check bootstrap.js && node --check keepzotero.js && node --check preferences.js && node --check scripts/build.mjs && node --check scripts/verify-xpi.mjs && node --check scripts/verify-update-manifest.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-xpi.mjs",
+    "verify:update": "node scripts/verify-update-manifest.mjs"
+  }
+}

@@ -1,0 +1,17 @@
+keepzotero9-preferences-heading = Keep Zotero Preferences
+keepzotero9-preferences-note = The title-bar close button and enabled shortcuts minimize Zotero. An explicit close from the taskbar or menu remains a real exit and can show a confirmation dialog.
+keepzotero9-cb-minimize-on-button =
+    .label = Minimize Zotero when clicking the title-bar close button
+keepzotero9-cb-check-exit =
+    .label = Ask for confirmation before Zotero really exits
+keepzotero9-cb-enable-ctrl-w =
+    .label = Change Ctrl/Command + W to minimize Zotero
+keepzotero9-gb-win-linux-only = Windows and Linux shortcuts
+keepzotero9-cb-enable-alt-f4 =
+    .label = Change Alt + F4 to minimize Zotero
+keepzotero9-cb-enable-ctrl-q =
+    .label = Change Ctrl + Q to minimize Zotero
+keepzotero9-macos-cmd-q-note = Command + Q always remains the explicit Quit shortcut on macOS.
+keepzotero9-exit-title = Exit Zotero?
+keepzotero9-exit-message = Do you really want to exit Zotero? Choose Cancel to keep Zotero running.
+keepzotero9-exit-button = Exit Zotero

@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "keepzotero9@keepzotero.local": {
+      "updates": [
+        {
+          "version": "1.0.1",
+          "update_link": "https://raw.githubusercontent.com/gaoyi-pg/zotero-keep/main/addon/dist/keepzotero_9.0-1.0.1.xpi",
+          "update_hash": "sha256:8854fd2a700783e27b3f116ea4d38a580c048ce77c604bf75859ec9ca974f91f",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0",
+              "strict_max_version": "9.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

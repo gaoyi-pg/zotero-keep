@@ -1,0 +1,17 @@
+keepzotero_9.0 is derived from KeepZotero by Yu-Hsiang M. Tsai:
+https://github.com/yhmtsai/KeepZotero
+
+Zotero 9 continuation repository:
+https://github.com/gaoyi-pg/zotero-keep
+
+Original portions:
+Copyright (c) 2022-2025, Yu-Hsiang M. Tsai
+
+The Zotero 9 port contains modifications made in 2026 by Yiyuan_Gao.
+It is an independent continuation and is not
+endorsed by the original author.
+
+Redistribution is governed by the BSD 3-Clause License in LICENSE. The
+copyright notice, license conditions, and disclaimer must remain available in
+source distributions and in documentation or other materials accompanying
+binary distributions.

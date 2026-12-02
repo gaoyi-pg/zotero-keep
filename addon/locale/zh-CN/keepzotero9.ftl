@@ -1,0 +1,17 @@
+keepzotero9-preferences-heading = Keep Zotero 设置
+keepzotero9-preferences-note = 标题栏关闭按钮和已启用的快捷键会把 Zotero 最小化；任务栏或菜单中的明确关闭仍属于真正退出，并可先显示确认窗口。
+keepzotero9-cb-minimize-on-button =
+    .label = 单击标题栏关闭按钮时最小化 Zotero
+keepzotero9-cb-check-exit =
+    .label = Zotero 真正退出前要求确认
+keepzotero9-cb-enable-ctrl-w =
+    .label = 将 Ctrl/Command + W 改为最小化 Zotero
+keepzotero9-gb-win-linux-only = Windows 和 Linux 快捷键
+keepzotero9-cb-enable-alt-f4 =
+    .label = 将 Alt + F4 改为最小化 Zotero
+keepzotero9-cb-enable-ctrl-q =
+    .label = 将 Ctrl + Q 改为最小化 Zotero
+keepzotero9-macos-cmd-q-note = 在 macOS 上，Command + Q 始终保留为明确退出快捷键。
+keepzotero9-exit-title = 要退出 Zotero 吗？
+keepzotero9-exit-message = 确实要退出 Zotero 吗？选择“取消”可让 Zotero 继续运行。
+keepzotero9-exit-button = 退出 Zotero

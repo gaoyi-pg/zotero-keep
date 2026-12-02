@@ -1,0 +1,34 @@
+<linkset>
+  <html:link rel="localization" href="keepzotero9.ftl" />
+</linkset>
+
+<vbox id="keepzotero9-preferences-root" onload="KeepZotero9Preferences.init()">
+  <groupbox id="keepzotero9-preferences-behavior">
+    <label><html:h2 data-l10n-id="keepzotero9-preferences-heading"></html:h2></label>
+    <description data-l10n-id="keepzotero9-preferences-note"></description>
+    <checkbox
+      id="keepzotero9-cb-minimize-on-button"
+      data-l10n-id="keepzotero9-cb-minimize-on-button"
+      preference="extensions.keepzotero9.cb_minimize_on_button" />
+    <checkbox
+      id="keepzotero9-cb-check-exit"
+      data-l10n-id="keepzotero9-cb-check-exit"
+      preference="extensions.keepzotero9.cb_check_exit" />
+    <checkbox
+      id="keepzotero9-cb-enable-ctrl-w"
+      data-l10n-id="keepzotero9-cb-enable-ctrl-w"
+      preference="extensions.keepzotero9.cb_enable_ctrl_w" />
+    <groupbox id="keepzotero9-preferences-win-linux">
+      <caption data-l10n-id="keepzotero9-gb-win-linux-only" />
+      <checkbox
+        id="keepzotero9-cb-enable-alt-f4"
+        data-l10n-id="keepzotero9-cb-enable-alt-f4"
+        preference="extensions.keepzotero9.cb_enable_alt_f4" />
+      <checkbox
+        id="keepzotero9-cb-enable-ctrl-q"
+        data-l10n-id="keepzotero9-cb-enable-ctrl-q"
+        preference="extensions.keepzotero9.cb_enable_ctrl_q" />
+      <label data-l10n-id="keepzotero9-macos-cmd-q-note" />
+    </groupbox>
+  </groupbox>
+</vbox>
