@@ -1,6 +1,6 @@
-# Keep Zotero
+# Keep Zotero 9.0
 
-Keep Zotero 9 open when you close its main window by mistake. The add-on minimizes the window to the taskbar and asks for confirmation when you explicitly quit. It is an independently maintained port of [KeepZotero](https://github.com/yhmtsai/KeepZotero) by Yu-Hsiang M. Tsai.
+This is an unofficial, personally maintained add-on for **Zotero 9.0**, adapted from the original [KeepZotero](https://github.com/yhmtsai/KeepZotero) add-on that Yu-Hsiang M. Tsai developed for **Zotero 6 and 7**. 
 
 ## Install
 
